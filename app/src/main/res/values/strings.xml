@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PersonalControl</string>
+    <string name="widget_streak_label">PersonalControl • Streak &amp; Gasto</string>
+    <string name="widget_streak_description">Acompanhe seu streak diário, gasto de hoje e lance despesas em 1 toque.</string>
+    <string name="widget_summary_label">PersonalControl • Resumo do Mês</string>
+    <string name="widget_summary_description">Veja seu saldo total, receitas, despesas e resultado do mês na tela inicial.</string>
+</resources>
